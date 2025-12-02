@@ -1,0 +1,8 @@
+C:\EApi\obj\Debug\net10.0\EApi.csproj.AssemblyReference.cache
+C:\EApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\EApi\obj\Debug\net10.0\EApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\EApi\obj\Debug\net10.0\EApi.AssemblyInfoInputs.cache
+C:\EApi\obj\Debug\net10.0\EApi.AssemblyInfo.cs
+C:\EApi\obj\Debug\net10.0\EApi.csproj.CoreCompileInputs.cache
+C:\EApi\obj\Debug\net10.0\EApi.MvcApplicationPartsAssemblyInfo.cs
+C:\EApi\obj\Debug\net10.0\EApi.MvcApplicationPartsAssemblyInfo.cache

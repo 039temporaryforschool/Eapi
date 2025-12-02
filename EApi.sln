@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EApi", "EApi.csproj", "{39FA81B8-3BD0-F231-FD6E-53B619A3D812}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{39FA81B8-3BD0-F231-FD6E-53B619A3D812}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39FA81B8-3BD0-F231-FD6E-53B619A3D812}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39FA81B8-3BD0-F231-FD6E-53B619A3D812}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39FA81B8-3BD0-F231-FD6E-53B619A3D812}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01C3C89D-A282-41AD-81C4-FD51834C0CF7}
+	EndGlobalSection
+EndGlobal
